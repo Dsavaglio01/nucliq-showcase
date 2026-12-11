@@ -1,49 +1,66 @@
-# NuCliq — Backend Architecture
+# NuCliq — Full-Stack Social Networking Platform
 
-NuCliq's backend supported a cross-platform social networking application designed to deliver real-time social interactions, multimedia content sharing and personalized user experiences.
+NuCliq is a cross-platform social networking application focused on community engagement, multimedia content sharing and advanced personalization.
 
-As co-founder and lead software engineer, I independently developed the backend infrastructure, API endpoints, database integrations and cloud services supporting the mobile and web applications.
+## Project Overview
 
-## Technology Stack
+**Role:** Co-Founder & Lead Software Engineer
 
-| Technology | Purpose |
-|---|---|
-| Node.js | Server-side application logic |
-| Express.js | REST API development |
-| Firebase Authentication | User authentication |
-| Cloud Firestore | Data persistence and real-time synchronization |
-| Google Cloud Platform | Cloud infrastructure |
-| Cloud Functions | Serverless backend processing |
+**Development period:** October 2022 – January 2025
 
-## Core Functionality
+**Platforms:** Mobile and Web
 
-- **Authentication:** User authentication and account management through Firebase.
-- **Social interactions:** Backend operations supporting posts, likes, comments, replies, shares, reposts and mentions.
-- **Multimedia content:** Backend processing supporting text, image and video content.
-- **Profile management:** User profile updates and real-time data synchronization.
-- **Notifications:** Event-driven notifications associated with social interactions.
-- **Personalization:** Firestore-backed theme marketplace and wallpaper sharing functionality.
+I co-founded NuCliq and independently developed its software infrastructure, collaborating with my co-founder on product strategy, business development and user interface design.
+
+The project reached approximately 50 early users and incorporated over 50 features spanning social networking, real-time communication, multimedia content and application personalization.
 
 ## Engineering Highlights
 
-- Developed RESTful API endpoints using Node.js and Express.
-- Implemented asynchronous backend operations and error handling.
-- Integrated Cloud Firestore to support real-time application functionality.
-- Utilized Google Cloud Functions for serverless backend processing.
-- Designed backend functionality shared across mobile and web clients.
+- Developed cross-platform mobile and web applications.
+- Architected shared backend infrastructure using Node.js, Firebase and Google Cloud Platform.
+- Implemented real-time messaging, multimedia feeds, notifications and social interactions.
+- Developed customizable themes, personalized content feeds and a theme marketplace.
+- Managed application deployment, debugging and iterative product development.
+- Took primary ownership of technical decisions throughout the software development lifecycle.
 
-## Example API Endpoint
+## Project Documentation
 
-`POST /api/likePost`
+| Component | Description | Documentation |
+|---|---|---|
+| Mobile | Cross-platform React Native and Expo application | [Mobile showcase](mobile/README.md) |
+| Web | Browser-based social networking application | [Web showcase](web/README.md) |
+| Backend | Shared APIs, database integrations and cloud infrastructure | [Backend showcase](backend/README.md) |
 
-Handles post interactions by updating the associated like records and triggering a notification for the post author.
+## Mobile Preview
+
+See the [mobile showcase](mobile/README.md) for application screenshots and four recorded feature demonstrations.
+
+## Web Preview
+
+See the [web showcase](web/README.md) for screenshots of the registration interface, dashboard and theme marketplace.
 
 ## System Architecture
 
-![NuCliq Backend Architecture](https://github.com/user-attachments/assets/1d96c86e-475f-402a-8238-3c01e8b36408)
+See the [backend showcase](backend/README.md) for the system architecture diagram, backend technologies and API implementation details.
 
-## Project Status
+## Technology Stack
 
-NuCliq was developed between October 2022 and January 2025 as an entrepreneurial software product.
+- **Mobile:** React Native, Expo
+- **Web:** React
+- **Languages:** TypeScript, JavaScript
+- **Backend:** Node.js, Express, REST APIs
+- **Database:** Cloud Firestore
+- **Infrastructure:** Firebase, Google Cloud Platform, Cloud Functions
+- **Development:** Git, GitHub
 
-This repository serves as a technical showcase documenting the project's engineering implementation and architecture. The original application source code remains private.
+## Source Code Availability
+
+This repository is a public technical showcase of NuCliq. The original application source code remains private.
+
+The documentation, screenshots and demonstrations illustrate the application's implemented functionality and engineering architecture.
+
+## Author
+
+Dominic Savaglio — Co-Founder & Lead Software Engineer
+
+[LinkedIn](https://www.linkedin.com/in/dominic-savaglio-2704aa1a9/) | [Portfolio](https://dsavaglio01.github.io/)
