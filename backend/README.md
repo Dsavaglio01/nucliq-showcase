@@ -39,7 +39,7 @@ As co-founder and lead software engineer, I independently developed the backend 
 Handles post interactions by updating the associated like records and triggering a notification for the post author.
 
 ## System Architecture
-
+```mermaid
 flowchart TD
     subgraph Clients["Client Applications"]
         M["Mobile — React Native / Expo"]
@@ -92,6 +92,7 @@ flowchart TD
     class S,P,T,G,I,PAY feature
     class FS,CF,ST,RC cloud
     class STR planned
+```
 
 ## Project Status
 
