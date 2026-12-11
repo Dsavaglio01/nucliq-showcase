@@ -41,7 +41,7 @@ As co-founder and lead software engineer, I independently developed the mobile a
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/feed.jpg" width="30%" alt="Home and Video Feed" />
+  <img src="screenshots/Feed.jpg" width="30%" alt="Home and Video Feed" />
   <img src="screenshots/marketplace.jpg" width="30%" alt="Theme Marketplace" />
   <img src="screenshots/theme-customization.jpg" width="30%" alt="Theme Customization" />
 </p>
