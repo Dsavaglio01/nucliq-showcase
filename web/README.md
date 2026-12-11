@@ -35,9 +35,9 @@ As co-founder and lead software engineer, I developed the web application and in
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/Feed.jpg" width="30%" alt="Registration" />
-  <img src="screenshots/Theme_Marketplace.jpg" width="30%" alt="Dashboard" />
-  <img src="screenshots/Theme_Customization.jpg" width="30%" alt="Theme Marketplace" />
+  <img src="screenshots/Registration.png" width="30%" alt="Registration" />
+  <img src="screenshots/Dashboard.png" width="30%" alt="Dashboard" />
+  <img src="screenshots/Theme_Marketplace.png" width="30%" alt="Theme Marketplace" />
 </p>
 
 <p align="center">
