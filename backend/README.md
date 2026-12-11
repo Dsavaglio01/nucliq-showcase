@@ -14,6 +14,8 @@ As co-founder and lead software engineer, I independently developed the backend 
 | Cloud Firestore | Data persistence and real-time synchronization |
 | Google Cloud Platform | Cloud infrastructure |
 | Cloud Functions | Serverless backend processing |
+| Revenue Cat | Implemented mobile purchase integration |
+| Cloud Functions | Payment integration under development |
 
 ## Core Functionality
 
