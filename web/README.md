@@ -34,17 +34,15 @@ As co-founder and lead software engineer, I developed the web application and in
 
 ## Screenshots
 
-### Registration
+<p align="center">
+  <img src="screenshots/Feed.jpg" width="30%" alt="Registration" />
+  <img src="screenshots/Theme_Marketplace.jpg" width="30%" alt="Dashboard" />
+  <img src="screenshots/Theme_Customization.jpg" width="30%" alt="Theme Marketplace" />
+</p>
 
-![Registration](docs/Registration.png)
-
-### Dashboard
-
-![Dashboard](docs/Dashboard.png)
-
-### Theme Marketplace
-
-![Theme Marketplace](docs/Theme_Marketplace.png)
+<p align="center">
+  Registration &nbsp; | &nbsp; Dashboard &nbsp; | &nbsp; Theme Marketplace
+</p>
 
 ## Project Status
 
