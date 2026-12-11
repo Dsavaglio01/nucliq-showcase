@@ -40,7 +40,58 @@ Handles post interactions by updating the associated like records and triggering
 
 ## System Architecture
 
-![NuCliq Backend Architecture](https://github.com/user-attachments/assets/1d96c86e-475f-402a-8238-3c01e8b36408)
+flowchart TD
+    subgraph Clients["Client Applications"]
+        M["Mobile — React Native / Expo"]
+        W["Web — React"]
+    end
+
+    subgraph Backend["Backend API Layer"]
+        API["Node.js / Express REST APIs"]
+    end
+
+    subgraph Features["Functional Domains"]
+        S["Social Interactions"]
+        P["Profile Management"]
+        T["Theme Marketplace"]
+        G["Groups — Cliqs"]
+        I["Media Handling"]
+        PAY["Payment Processing"]
+    end
+
+    subgraph Cloud["Cloud Infrastructure"]
+        FS["Cloud Firestore"]
+        CF["Cloud Functions"]
+        ST["Firebase Storage"]
+    end
+
+    subgraph Payments["Payment Integrations"]
+        RC["RevenueCat — Implemented on Mobile"]
+        STR["Stripe — In Development"]
+    end
+
+    M --> API
+    W --> API
+    API --> S & P & T & G & PAY
+    M --> I
+    W --> I
+    I --> ST
+    S & P & T & G --> FS
+    S & P & T & G --> CF
+    PAY --> RC
+    PAY -.-> STR
+
+    classDef client fill:#172554,stroke:#60a5fa,color:#ffffff
+    classDef backend fill:#312e81,stroke:#818cf8,color:#ffffff
+    classDef feature fill:#1e293b,stroke:#64748b,color:#ffffff
+    classDef cloud fill:#064e3b,stroke:#34d399,color:#ffffff
+    classDef planned fill:#422006,stroke:#f59e0b,color:#ffffff,stroke-dasharray:5 5
+
+    class M,W client
+    class API backend
+    class S,P,T,G,I,PAY feature
+    class FS,CF,ST,RC cloud
+    class STR planned
 
 ## Project Status
 
