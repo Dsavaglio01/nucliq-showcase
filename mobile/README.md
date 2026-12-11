@@ -40,17 +40,15 @@ As co-founder and lead software engineer, I independently developed the mobile a
 
 ## Screenshots
 
-### Home / Video Feed
+<p align="center">
+  <img src="screenshots/feed.jpg" width="30%" alt="Home and Video Feed" />
+  <img src="screenshots/marketplace.jpg" width="30%" alt="Theme Marketplace" />
+  <img src="screenshots/theme-customization.jpg" width="30%" alt="Theme Customization" />
+</p>
 
-![Home and Video Feed](https://i.imgur.com/6h6dlY3.jpeg)
-
-### Theme Marketplace
-
-![Theme Marketplace](https://i.imgur.com/dO3HM1B.jpeg)
-
-### Theme Customization
-
-![Apply Theme View](https://i.imgur.com/vwnjGLF.jpeg)
+<p align="center">
+  Home Feed &nbsp; | &nbsp; Theme Marketplace &nbsp; | &nbsp; Theme Customization
+</p>
 
 ## Video Demonstrations
 
